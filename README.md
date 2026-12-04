@@ -22,7 +22,7 @@ A small collection of static concept pages, pitches, and lightweight product pro
 
 - **Film:** [OS 2031 ansehen](https://nox-do.github.io/client-concepts/os2031/). Für die Wiedergabe den Ton einschalten. Der Film startet als HTML-Animation im Browser und benötigt keinen Server, Build-Prozess oder externe Ressourcen.
 - **Bedienung:** Leertaste pausiert bzw. setzt fort. Die interne Schnittstelle `OS2031.seek(seconds)` dient dem reproduzierbaren, zeitgenauen Rendern von Einzelbildern und Videofassungen; sie ist kein sichtbares Bedienelement.
-- **Vorschaubild:** Ein echtes Standbild des Films nach Öffnung des Vorhangs (ca. 2,4 Sekunden), nicht ein generierter Mock-up. Für die Projektübersicht unter `assets/os2031-thumb.webp` vorgesehen.
+- **Vorschaubild:** Ein echtes Standbild des Films nach Öffnung des Vorhangs (ca. 2,4 Sekunden), nicht ein generierter Mock-up. Für die Projektübersicht als kompaktes WebP-Daten-URI direkt in `index.html` eingebettet; keine zusätzliche Bilddatei erforderlich.
 - **Videoexport:** Eine separate MP4-Fassung für LinkedIn kann lokal aus der HTML-Timeline erstellt werden. MP4-Dateien müssen nicht ins Repository: Die eigenständige HTML-Datei bleibt die öffentliche Quelle. Die bestehende Musiksynchronisation ist zu bewahren.
 
 ## Gestaltung und Bilder
