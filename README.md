@@ -6,7 +6,7 @@ A small collection of static concept pages, pitches, and lightweight product pro
 
 ## Concepts
 
-- OS 2031 — https://nox-do.github.io/client-concepts/os2031/ — filmischer Zukunftspitch über dynamisch entstehende Arbeitsräume; eigenständige HTML-Datei mit eingebettetem Audio, ohne Build-Prozess.
+- OS 2031 — https://nox-do.github.io/client-concepts/os2031/ — filmischer Zukunftspitch über ein Betriebssystem, das aus Absichten dynamisch passende Arbeitsräume entstehen lässt. Eigenständige HTML-Datei mit eingebettetem Audio, ohne Build-Prozess. Originaldauer: 69,3 Sekunden; Leertaste pausiert und setzt fort.
 
 - Wartezimmer - https://nox-do.github.io/wartezimmer/ — lokale Praxisorganisation; Source-available. Quellcode: https://github.com/nox-do/wartezimmer. Downloads: https://github.com/nox-do/wartezimmer/releases/tag/v6.1.7
 - Klartext fuer LinkedIn - https://nox-do.github.io/klartext-fuer-linkedin/
@@ -17,6 +17,13 @@ A small collection of static concept pages, pitches, and lightweight product pro
 - BB Pilot — https://bbpilot.de/de — öffentliche Website und App, kein Repository-Link.
 - SokoBoulder — https://github.com/nox-do/sokoboulder — native macOS-Spiele; Downloads über Releases.
 - Gedankenpalast — frühes Experiment mit einer statischen Luanti-Bibliotheksprobe; noch keine öffentliche Demo und kein Repository-Link.
+
+## OS 2031 – Film und Wiedergabe
+
+- **Film:** [OS 2031 ansehen](https://nox-do.github.io/client-concepts/os2031/). Für die Wiedergabe den Ton einschalten. Der Film startet als HTML-Animation im Browser und benötigt keinen Server, Build-Prozess oder externe Ressourcen.
+- **Bedienung:** Leertaste pausiert bzw. setzt fort. Die interne Schnittstelle `OS2031.seek(seconds)` dient dem reproduzierbaren, zeitgenauen Rendern von Einzelbildern und Videofassungen; sie ist kein sichtbares Bedienelement.
+- **Vorschaubild:** Ein echtes Standbild des Films nach Öffnung des Vorhangs (ca. 2,4 Sekunden), nicht ein generierter Mock-up. Für die Projektübersicht unter `assets/os2031-thumb.webp` vorgesehen.
+- **Videoexport:** Eine separate MP4-Fassung für LinkedIn kann lokal aus der HTML-Timeline erstellt werden. MP4-Dateien müssen nicht ins Repository: Die eigenständige HTML-Datei bleibt die öffentliche Quelle. Die bestehende Musiksynchronisation ist zu bewahren.
 
 ## Gestaltung und Bilder
 
